@@ -1,12 +1,12 @@
 import random
-print("bienvenido al era")
-print("de repente caes demayado y despierta a dentro de la mansion tu mision sal con vida")
 clase = input( "¿que clase eres?  espadachin,arquero,,mago:").lower().strip()
 jugador_vida = 100
 habilidad_nombre=""
 equipo_nombre=""
 daño_min=0
 daño_max=0
+print("bienvenido la historia arranca llegando a la mansion calavera llamada asi por que esta repleta de esqueletos ")
+print("de repente caes demayado y despierta a dentro de la mansion tu mision sal con vida")
 if clase == "mago":
     jugador_vida=100
     habilidad_nombre="bola de fuego"
