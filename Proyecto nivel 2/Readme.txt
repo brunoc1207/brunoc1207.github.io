@@ -1,2 +1,3 @@
 python 
-txt y abientado de capilla
+txt y ambientado de capilla
+inicio py es con imagenes
